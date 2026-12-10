@@ -1,4 +1,4 @@
-# 🏞️ $\color{#191970}{\text{bioinformatics-adventure}}$
+# 🏞️ $\color{#191970}{\text{**bioinformatics-adventure**}}$
 This repository is for my practice with bioinformatics tools. Excited for this new adventure!
 
 ## Current Focus
